@@ -3,7 +3,6 @@
 
 # Kamu Desktop
 kamuriki-desktop
-abiword
 acpi-support
 ark
 ardour
@@ -29,7 +28,6 @@ fonts-thai-tlwg
 fonts-tibetan-machine
 fwupd
 fwupd-signed
-gnumeric
 hplip
 k3b
 kate
@@ -38,6 +36,10 @@ kde-spectacle
 krita
 laptop-detect
 libnss-mdns
+libreoffice-calc
+libreoffice-kf6
+libreoffice-l10n-ja
+libreoffice-writer
 memtest86+
 okular
 packagekit
