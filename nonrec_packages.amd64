@@ -71,6 +71,13 @@ yabridgectl-wine10
 yabridget
 zsync
 
+# PipeWire
+pipewire
+pipewire-pulse
+pipewire-alsa
+pipewire-jack
+wireplumber
+
 # LV2 Plugins
 ardour-lv2-plugins
 amsynth
