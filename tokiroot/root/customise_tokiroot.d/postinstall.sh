@@ -13,3 +13,6 @@ fi
 systemctl --global enable pipewire.service pipewire.socket
 systemctl --global enable pipewire-pulse.service pipewire-pulse.socket
 systemctl --global enable wireplumber.service
+
+cp /usr/share/doc/pipewire/examples/ld.so.conf.d/pipewire-jack-*.conf /etc/ld.so.conf.d/
+ldconfig
